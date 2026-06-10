@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <!-- Background -->
+  <rect width="200" height="150" rx="8" fill="#111820"/>
+  
+  <!-- Room floor -->
+  <rect x="20" y="80" width="160" height="60" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Boardroom table (long rectangular) -->
+  <rect x="55" y="95" width="90" height="28" rx="4" fill="#1e2d3d" stroke="#00bcd4" stroke-width="1.5"/>
+  <rect x="58" y="97" width="84" height="24" rx="3" fill="#243447"/>
+  
+  <!-- Chairs along table sides -->
+  <g fill="#0d4f3c" stroke="#1a7a5c" stroke-width="1">
+    <!-- Left side chairs -->
+    <rect x="40" y="97" width="12" height="10" rx="3"/>
+    <rect x="40" y="110" width="12" height="10" rx="3"/>
+    <!-- Right side chairs -->
+    <rect x="148" y="97" width="12" height="10" rx="3"/>
+    <rect x="148" y="110" width="12" height="10" rx="3"/>
+    <!-- End chairs (top) -->
+    <rect x="82" y="85" width="16" height="10" rx="3"/>
+    <rect x="102" y="85" width="16" height="10" rx="3"/>
+    <!-- End chairs (bottom) -->
+    <rect x="82" y="123" width="16" height="10" rx="3"/>
+    <rect x="102" y="123" width="16" height="10" rx="3"/>
+  </g>
+  
+  <!-- Wall -->
+  <rect x="40" y="15" width="120" height="60" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Presentation screen -->
+  <rect x="55" y="22" width="90" height="45" rx="3" fill="#243447" stroke="#00bcd4" stroke-width="1"/>
+  <rect x="60" y="27" width="80" height="35" rx="2" fill="#1e2d3d"/>
+  <!-- Screen content lines -->
+  <line x1="65" y1="38" x2="135" y2="38" stroke="#1a7a5c" stroke-width="1" opacity="0.6"/>
+  <line x1="65" y1="44" x2="120" y2="44" stroke="#1a7a5c" stroke-width="1" opacity="0.4"/>
+  <line x1="65" y1="50" x2="105" y2="50" stroke="#00bcd4" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Label -->
+  <text x="100" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#a0aec0">Meeting Room</text>
+</svg>

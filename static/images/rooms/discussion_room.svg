@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <!-- Background -->
+  <rect width="200" height="150" rx="8" fill="#111820"/>
+  
+  <!-- Room floor -->
+  <rect x="20" y="90" width="160" height="50" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Round table -->
+  <ellipse cx="100" cy="105" rx="35" ry="12" fill="#1e2d3d" stroke="#00bcd4" stroke-width="1.5"/>
+  <ellipse cx="100" cy="102" rx="32" ry="10" fill="#243447"/>
+  
+  <!-- Chairs around table -->
+  <g fill="#0d4f3c" stroke="#1a7a5c" stroke-width="1">
+    <!-- Top chairs -->
+    <rect x="78" y="85" width="16" height="10" rx="3"/>
+    <rect x="106" y="85" width="16" height="10" rx="3"/>
+    <!-- Bottom chairs -->
+    <rect x="78" y="115" width="16" height="10" rx="3"/>
+    <rect x="106" y="115" width="16" height="10" rx="3"/>
+    <!-- Left chairs -->
+    <rect x="55" y="95" width="14" height="10" rx="3"/>
+    <!-- Right chairs -->
+    <rect x="130" y="95" width="14" height="10" rx="3"/>
+  </g>
+  
+  <!-- Wall feature -->
+  <rect x="40" y="20" width="120" height="65" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Whiteboard on wall -->
+  <rect x="60" y="30" width="80" height="40" rx="3" fill="#243447" stroke="#00bcd4" stroke-width="1"/>
+  <line x1="65" y1="55" x2="135" y2="55" stroke="#1a7a5c" stroke-width="1" opacity="0.5"/>
+  <line x1="65" y1="48" x2="110" y2="48" stroke="#1a7a5c" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Label -->
+  <text x="100" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#a0aec0">Discussion Room</text>
+</svg>

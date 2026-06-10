@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUM Room Booking - Admin</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="admin">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="/admin" class="navbar-brand">
+            <div class="brand-icon">OUM</div>
+            <span>Learning Centre</span>
+        </a>
+        <ul class="navbar-links">
+            <li><a href="/admin" class="active">Admin</a></li>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/admin/logout" class="logout-btn">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1>Booking Management</h1>
+            <p>Review, approve, or reject room booking requests.</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <div class="filter-group">
+                <label>LC:</label>
+                <select id="filter-lc" class="form-select">
+                    <option value="">All Learning Centres</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Status:</label>
+                <select id="filter-status" class="form-select">
+                    <option value="">All</option>
+                    <option value="pending">Pending</option>
+                    <option value="approved">Approved</option>
+                    <option value="rejected">Rejected</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>From:</label>
+                <input type="date" id="filter-date-from" class="form-input">
+            </div>
+            <div class="filter-group">
+                <label>To:</label>
+                <input type="date" id="filter-date-to" class="form-input">
+            </div>
+            <div class="filter-group">
+                <label>Dept:</label>
+                <select id="filter-department" class="form-select">
+                    <option value="">All Departments</option>
+                    <option value="Faculty of IT">Faculty of IT</option>
+                    <option value="Faculty of Business">Faculty of Business</option>
+                    <option value="Faculty of Education">Faculty of Education</option>
+                    <option value="Administration">Administration</option>
+                    <option value="Student Affairs">Student Affairs</option>
+                    <option value="Others">Others</option>
+                </select>
+            </div>
+            <div class="filter-actions">
+                <button id="filter-search-btn" class="btn btn-primary btn-sm">Search</button>
+                <button id="filter-clear-btn" class="btn btn-outline btn-sm">Clear</button>
+            </div>
+        </div>
+
+        <!-- Bookings Table -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>LC</th>
+                        <th>Room</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="bookings-tbody">
+                    <!-- Rows populated by JS -->
+                </tbody>
+            </table>
+
+            <!-- Empty state -->
+            <div id="table-empty" class="table-empty" style="display:none;">
+                <p>No bookings found matching your filters.</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="table-footer">
+                <span id="table-footer-count">Loading...</span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <span class="footer-brand">OUM</span> Learning Centre Room Booking System &copy; 2024 Open University Malaysia
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

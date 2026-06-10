@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <!-- Background -->
+  <rect width="200" height="150" rx="8" fill="#111820"/>
+  
+  <!-- Room floor -->
+  <rect x="20" y="60" width="160" height="80" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Whiteboard at top -->
+  <rect x="50" y="12" width="100" height="35" rx="3" fill="#243447" stroke="#00bcd4" stroke-width="1.5"/>
+  <rect x="55" y="16" width="90" height="27" rx="2" fill="#1e2d3d"/>
+  <!-- Whiteboard content -->
+  <line x1="60" y1="24" x2="140" y2="24" stroke="#1a7a5c" stroke-width="1" opacity="0.6"/>
+  <line x1="60" y1="30" x2="130" y2="30" stroke="#1a7a5c" stroke-width="1" opacity="0.4"/>
+  <line x1="60" y1="36" x2="110" y2="36" stroke="#00bcd4" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Classroom rows (3 rows of desks) -->
+  <g>
+    <!-- Row 1 -->
+    <rect x="35" y="70" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="85" y="70" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="135" y="70" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    
+    <!-- Row 2 -->
+    <rect x="35" y="90" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="85" y="90" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="135" y="90" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    
+    <!-- Row 3 -->
+    <rect x="35" y="110" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="85" y="110" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="135" y="110" width="30" height="8" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+  </g>
+  
+  <!-- Seats (small circles behind desks) -->
+  <g fill="#0d4f3c" stroke="#1a7a5c" stroke-width="0.8">
+    <!-- Row 1 seats -->
+    <circle cx="50" cy="82" r="4"/><circle cx="100" cy="82" r="4"/><circle cx="150" cy="82" r="4"/>
+    <!-- Row 2 seats -->
+    <circle cx="50" cy="102" r="4"/><circle cx="100" cy="102" r="4"/><circle cx="150" cy="102" r="4"/>
+    <!-- Row 3 seats -->
+    <circle cx="50" cy="122" r="4"/><circle cx="100" cy="122" r="4"/><circle cx="150" cy="122" r="4"/>
+  </g>
+  
+  <!-- Label -->
+  <text x="100" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#a0aec0">Training Room</text>
+</svg>

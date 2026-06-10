@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUM Room Booking - Admin Login</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="login">
+
+    <div class="login-page">
+        <div class="login-card">
+            <!-- Logo -->
+            <div class="login-logo">OUM</div>
+
+            <h2>Admin Login</h2>
+
+            {% if error %}
+            <div class="login-error">{{ error }}</div>
+            {% endif %}
+
+            <form method="POST" action="/admin/login">
+                <!-- Username -->
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <div class="input-icon-wrapper">
+                        <span class="icon">👤</span>
+                        <input type="text" id="username" name="username" class="form-input" placeholder="Enter username" required autofocus>
+                    </div>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-icon-wrapper">
+                        <span class="icon">🔒</span>
+                        <input type="password" id="password" name="password" class="form-input" placeholder="Enter password" required>
+                    </div>
+                </div>
+
+                <!-- Login Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </div>
+            </form>
+
+            <div class="login-footer">
+                <a href="/">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

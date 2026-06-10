@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUM Room Booking</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="index">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="/" class="navbar-brand">
+            <div class="brand-icon">OUM</div>
+            <span>Learning Centre</span>
+        </a>
+        <ul class="navbar-links">
+            <li><a href="/" class="active">Home</a></li>
+            <li><a href="/login">Admin Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Book a <span class="highlight">Room</span></h1>
+            <p>Reserve a room at any OUM Learning Centre across Malaysia. Select your centre, pick a room, and submit your booking request.</p>
+        </section>
+
+        <!-- Booking Form Card -->
+        <section class="card">
+            <div class="card-header">Booking Form</div>
+
+            <form id="booking-form" novalidate>
+                <!-- Row 1: Name, Department -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="full-name">Full Name *</label>
+                        <div class="input-icon-wrapper">
+                            <span class="icon">👤</span>
+                            <input type="text" id="full-name" class="form-input" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-error-msg"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="department-select">Department *</label>
+                        <select id="department-select" class="form-select" required>
+                            <option value="">— Select Department —</option>
+                            <option value="Faculty of IT">Faculty of IT</option>
+                            <option value="Faculty of Business">Faculty of Business</option>
+                            <option value="Faculty of Education">Faculty of Education</option>
+                            <option value="Administration">Administration</option>
+                            <option value="Student Affairs">Student Affairs</option>
+                            <option value="Others">Others</option>
+                        </select>
+                        <div class="form-error-msg"></div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Email, Phone -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email-input">Email *</label>
+                        <div class="input-icon-wrapper">
+                            <span class="icon">✉</span>
+                            <input type="email" id="email-input" class="form-input" placeholder="your.email@oum.edu.my" required>
+                        </div>
+                        <div class="form-error-msg"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone-input">Phone Number *</label>
+                        <div class="input-icon-wrapper">
+                            <span class="icon">📱</span>
+                            <input type="tel" id="phone-input" class="form-input" placeholder="012-345 6789" required>
+                        </div>
+                        <div class="form-error-msg"></div>
+                    </div>
+                </div>
+
+                <!-- Row 3: Learning Centre, Room -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="lc-select">Learning Centre *</label>
+                        <select id="lc-select" class="form-select" required>
+                            <option value="">— Select Learning Centre —</option>
+                        </select>
+                        <div class="form-error-msg"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="room-select">Room *</label>
+                        <select id="room-select" class="form-select" required>
+                            <option value="">— Select Room —</option>
+                        </select>
+                        <div class="form-error-msg"></div>
+                    </div>
+                </div>
+
+                <!-- Room Preview (hidden until room selected) -->
+                <div id="room-preview" class="room-preview hidden">
+                    <img id="preview-image" class="room-image" src="/static/images/rooms/discussion_room.svg" alt="Room preview">
+                    <div class="room-details">
+                        <h4 id="preview-name">Room Name</h4>
+                        <p><span class="room-type-badge" id="preview-type">Type</span></p>
+                        <p>Capacity: <strong id="preview-capacity">0</strong> persons</p>
+                    </div>
+                </div>
+
+                <!-- Row 4: Date, Start Time, End Time -->
+                <div class="form-row-3">
+                    <div class="form-group">
+                        <label for="booking-date">Booking Date *</label>
+                        <input type="date" id="booking-date" class="form-input" required>
+                        <div class="form-error-msg"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="start-time">Start Time *</label>
+                        <input type="time" id="start-time" class="form-input" required>
+                        <div class="form-error-msg"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="end-time">End Time *</label>
+                        <input type="time" id="end-time" class="form-input" required>
+                        <div class="form-error-msg"></div>
+                    </div>
+                </div>
+
+                <!-- Purpose -->
+                <div class="form-group">
+                    <label for="purpose-input">Purpose / Remarks</label>
+                    <textarea id="purpose-input" class="form-textarea" placeholder="Brief description of the booking purpose (optional)"></textarea>
+                </div>
+
+                <!-- Submit -->
+                <div class="form-group mt-8">
+                    <button type="submit" id="submit-btn" class="btn btn-primary btn-full">Submit Booking</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <span class="footer-brand">OUM</span> Learning Centre Room Booking System &copy; 2024 Open University Malaysia
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

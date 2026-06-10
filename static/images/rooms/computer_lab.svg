@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <!-- Background -->
+  <rect width="200" height="150" rx="8" fill="#111820"/>
+  
+  <!-- Room floor -->
+  <rect x="20" y="60" width="160" height="80" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Computer workstations - Row 1 -->
+  <g>
+    <!-- Desk 1 -->
+    <rect x="30" y="70" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="33" y="66" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="38" y="62" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+    
+    <!-- Desk 2 -->
+    <rect x="70" y="70" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="73" y="66" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="78" y="62" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+    
+    <!-- Desk 3 -->
+    <rect x="110" y="70" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="113" y="66" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="118" y="62" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+    
+    <!-- Desk 4 -->
+    <rect x="150" y="70" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="153" y="66" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="158" y="62" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Computer workstations - Row 2 -->
+  <g>
+    <rect x="30" y="100" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="33" y="96" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="38" y="92" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+    
+    <rect x="70" y="100" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="73" y="96" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="78" y="92" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+    
+    <rect x="110" y="100" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="113" y="96" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="118" y="92" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+    
+    <rect x="150" y="100" width="25" height="10" rx="2" fill="#1e2d3d" stroke="#1a7a5c" stroke-width="0.8"/>
+    <rect x="153" y="96" width="12" height="8" rx="1" fill="#243447" stroke="#00bcd4" stroke-width="0.8"/>
+    <rect x="158" y="92" width="6" height="4" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Seats -->
+  <g fill="#0d4f3c" stroke="#1a7a5c" stroke-width="0.8">
+    <circle cx="42" cy="83" r="4"/><circle cx="82" cy="83" r="4"/><circle cx="122" cy="83" r="4"/><circle cx="162" cy="83" r="4"/>
+    <circle cx="42" cy="113" r="4"/><circle cx="82" cy="113" r="4"/><circle cx="122" cy="113" r="4"/><circle cx="162" cy="113" r="4"/>
+  </g>
+  
+  <!-- Wall -->
+  <rect x="40" y="15" width="120" height="40" rx="4" fill="#1a2332" stroke="#2d3748" stroke-width="1"/>
+  
+  <!-- Instructor station -->
+  <rect x="75" y="22" width="50" height="25" rx="3" fill="#243447" stroke="#00bcd4" stroke-width="1"/>
+  <rect x="80" y="27" width="25" height="12" rx="1" fill="#1e2d3d" stroke="#00bcd4" stroke-width="0.8"/>
+  <rect x="85" y="24" width="14" height="5" rx="1" fill="#1a2332" stroke="#00bcd4" stroke-width="0.5"/>
+  
+  <!-- Label -->
+  <text x="100" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#a0aec0">Computer Lab</text>
+</svg>
